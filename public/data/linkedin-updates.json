@@ -1,0 +1,67 @@
+{
+  "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
+  "instructions": "Update entries here anytime to publish LinkedIn posts or paste an official LinkedIn post URL / embedUrl without touching frontend components. Automated LinkedIn API sync activates automatically when LINKEDIN_ACCESS_TOKEN and LINKEDIN_PERSON_URN are configured on the server/CI.",
+  "updates": [
+    {
+      "id": "li-skimitar-internship",
+      "category": "Internship Announcement",
+      "title": "Completed Offline Machine Learning Internship at Skimitar Hindusthan Pvt. Ltd.",
+      "summary": "Completed a 15-day hands-on offline Machine Learning internship building practical model workflows and applying ML engineering practices to real-world datasets.",
+      "date": "2026-06-30",
+      "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+      "embedUrl": "",
+      "tags": ["Machine Learning", "Internship", "Python"]
+    },
+    {
+      "id": "li-nscet-nexora-runner-up",
+      "category": "Hackathon Achievement",
+      "title": "Runner-Up at NSCET Nexora 2026 — Team ML FREAKS (Project NUVI)",
+      "summary": "Built Project NUVI, an offline-first digital healthcare platform, during a 30-hour inter-college hackathon and secured Runner-Up honors.",
+      "date": "2026-04-15",
+      "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+      "embedUrl": "",
+      "tags": ["Hackathon", "HealthTech", "AI Systems"]
+    },
+    {
+      "id": "li-nptel-hci-elite",
+      "category": "Certification",
+      "title": "NPTEL Elite Certification in Human Computer Interaction (96%)",
+      "summary": "Earned NPTEL Elite distinction from IIT with a consolidated score of 96%, strengthening human-centered AI interface design.",
+      "date": "2026-04-01",
+      "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+      "embedUrl": "",
+      "tags": ["NPTEL", "HCI", "UI Engineering"]
+    },
+    {
+      "id": "li-saiket-ml-internship",
+      "category": "Internship Announcement",
+      "title": "Machine Learning Internship Completed at Saiket Systems",
+      "summary": "Worked on structured data preprocessing, feature preparation, and reproducible machine learning dataset pipelines.",
+      "date": "2026-03-20",
+      "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+      "embedUrl": "",
+      "tags": ["Data Pipelines", "Feature Engineering", "ML"]
+    },
+    {
+      "id": "li-naukri-young-turks",
+      "category": "Career Milestone",
+      "title": "93.91 Percentile Certificate of Merit — Naukri Campus Young Turks 2026",
+      "summary": "Recognized with a national Certificate of Merit in Naukri Campus Young Turks 2026 in collaboration with HCLTech.",
+      "date": "2026-03-05",
+      "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+      "embedUrl": "",
+      "tags": ["Merit", "HCLTech", "Aptitude"]
+    },
+    {
+      "id": "li-tailor-io-yolov8",
+      "category": "Technical Post",
+      "title": "Engineering TAILOR.IO — Real-Time YOLOv8 Textile Defect Inspection",
+      "summary": "Shared technical architecture for automated bounding-box fabric defect localization using YOLOv8, OpenCV, and Streamlit.",
+      "date": "2026-02-18",
+      "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+      "embedUrl": "",
+      "tags": ["YOLOv8", "Computer Vision", "OpenCV"]
+    }
+  ]
+}
+

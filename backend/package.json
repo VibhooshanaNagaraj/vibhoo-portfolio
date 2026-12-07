@@ -1,0 +1,24 @@
+{
+  "name": "vibhooshana-portfolio-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-updating backend API & scheduled synchronization service for Vibhooshana Nagaraj's AI/ML Portfolio",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "sync": "node ../scripts/sync-portfolio.mjs",
+    "verify:supabase": "node scripts/verify-supabase.mjs",
+    "test": "node tests/backend.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "node-cron": "^3.0.3"
+  }
+}
+

@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "lastSyncedAt": "2026-12-07T16:29:03.128Z",
+  "lastAttemptAt": "2026-12-07T16:40:19.588Z",
+  "syncIntervalMinutes": 360,
+  "github": {
+    "status": "ok",
+    "stale": false,
+    "error": null,
+    "source": "github-rest-public",
+    "lastUpdated": "2026-12-07T16:29:02.620Z",
+    "lastAttemptAt": "2026-12-07T16:29:02.620Z",
+    "profile": {
+      "username": "VibhooshanaNagaraj",
+      "profileUrl": "https://github.com/VibhooshanaNagaraj",
+      "publicRepos": 9,
+      "followers": 0,
+      "following": 0,
+      "totalStars": 0,
+      "totalForks": 0
+    },
+    "repos": [
+      {
+        "id": 1356108427,
+        "name": "dhana-book-store-billing",
+        "fullName": "VibhooshanaNagaraj/dhana-book-store-billing",
+        "description": "",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/dhana-book-store-billing",
+        "homepage": "https://dhana-book-store-billing.vercel.app",
+        "topics": [],
+        "createdAt": "2026-09-03T15:02:59Z",
+        "updatedAt": "2026-09-03T15:11:32Z",
+        "pushedAt": "2026-09-03T15:06:17Z"
+      },
+      {
+        "id": 1354841949,
+        "name": "AI-Connect",
+        "fullName": "VibhooshanaNagaraj/AI-Connect",
+        "description": "",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/AI-Connect",
+        "homepage": "https://ai-connect-eight.vercel.app",
+        "topics": [],
+        "createdAt": "2026-09-02T14:07:57Z",
+        "updatedAt": "2026-09-02T14:51:16Z",
+        "pushedAt": "2026-09-02T14:22:38Z"
+      },
+      {
+        "id": 1305503968,
+        "name": "sri-raam",
+        "fullName": "VibhooshanaNagaraj/sri-raam",
+        "description": "",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/sri-raam",
+        "homepage": "https://sree-sakthi-tailors.vercel.app",
+        "topics": [],
+        "createdAt": "2026-07-19T07:17:08Z",
+        "updatedAt": "2026-07-29T17:41:36Z",
+        "pushedAt": "2026-07-29T17:41:32Z"
+      },
+      {
+        "id": 1306317152,
+        "name": "SriRaam",
+        "fullName": "VibhooshanaNagaraj/SriRaam",
+        "description": "",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/SriRaam",
+        "homepage": "https://sri-raam.vercel.app",
+        "topics": [],
+        "createdAt": "2026-07-20T07:02:16Z",
+        "updatedAt": "2026-07-20T07:12:08Z",
+        "pushedAt": "2026-07-20T07:09:37Z"
+      },
+      {
+        "id": 1305154646,
+        "name": "SriRaam-Digital",
+        "fullName": "VibhooshanaNagaraj/SriRaam-Digital",
+        "description": "",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/SriRaam-Digital",
+        "homepage": "https://sri-raam-digital.vercel.app",
+        "topics": [],
+        "createdAt": "2026-07-18T18:55:09Z",
+        "updatedAt": "2026-07-19T10:14:35Z",
+        "pushedAt": "2026-07-19T10:14:31Z"
+      },
+      {
+        "id": 1267371951,
+        "name": "Grievance-Portal",
+        "fullName": "VibhooshanaNagaraj/Grievance-Portal",
+        "description": "Tamil Nadu Grievance Portal – A citizen complaint registration and grievance tracking system with real-time status monitoring.",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/Grievance-Portal",
+        "homepage": "",
+        "topics": [],
+        "createdAt": "2026-06-12T13:32:52Z",
+        "updatedAt": "2026-06-12T13:56:31Z",
+        "pushedAt": "2026-06-12T13:56:21Z"
+      },
+      {
+        "id": 1267356174,
+        "name": "QA",
+        "fullName": "VibhooshanaNagaraj/QA",
+        "description": "QA Machinery Portal for automated measurement verification and quality inspection.",
+        "language": null,
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/QA",
+        "homepage": "",
+        "topics": [],
+        "createdAt": "2026-06-12T13:16:02Z",
+        "updatedAt": "2026-06-12T13:16:03Z",
+        "pushedAt": "2026-06-12T13:16:03Z"
+      },
+      {
+        "id": 1267322814,
+        "name": "fabric-defect-detection",
+        "fullName": "VibhooshanaNagaraj/fabric-defect-detection",
+        "description": "Machine Learning-based Fabric Defect Detection System for automated textile quality inspection.",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/fabric-defect-detection",
+        "homepage": "",
+        "topics": [],
+        "createdAt": "2026-06-12T12:39:38Z",
+        "updatedAt": "2026-06-12T12:50:22Z",
+        "pushedAt": "2026-06-12T12:50:18Z"
+      }
+    ]
+  },
+  "leetcode": {
+    "status": "ok",
+    "stale": false,
+    "error": null,
+    "lastUpdated": "2026-12-07T16:29:02.672Z",
+    "lastAttemptAt": "2026-12-07T16:29:02.672Z",
+    "username": "VibhooshanaNagaraj",
+    "profileUrl": "https://leetcode.com/u/VibhooshanaNagaraj/",
+    "totalSolved": 54,
+    "totalQuestions": 4137,
+    "easySolved": 38,
+    "totalEasy": 979,
+    "mediumSolved": 12,
+    "totalMedium": 2160,
+    "hardSolved": 4,
+    "totalHard": 998,
+    "ranking": 2768797,
+    "totalSubmissions": 65,
+    "acceptedSubmissions": 59,
+    "acceptanceRate": 90.8,
+    "streak": 8,
+    "totalActiveDays": 19,
+    "recentSubmissions": [
+      {
+        "title": "Reverse Integer",
+        "titleSlug": "reverse-integer",
+        "timestamp": 1796659935,
+        "statusDisplay": "Accepted",
+        "lang": "python"
+      },
+      {
+        "title": "Reverse Integer",
+        "titleSlug": "reverse-integer",
+        "timestamp": 1796659890,
+        "statusDisplay": "Restrictions Failed",
+        "lang": "python"
+      },
+      {
+        "title": "Zigzag Conversion",
+        "titleSlug": "zigzag-conversion",
+        "timestamp": 1796659324,
+        "statusDisplay": "Accepted",
+        "lang": "python"
+      },
+      {
+        "title": "Longest Palindromic Substring",
+        "titleSlug": "longest-palindromic-substring",
+        "timestamp": 1796639433,
+        "statusDisplay": "Accepted",
+        "lang": "python"
+      },
+      {
+        "title": "Longest Palindromic Substring",
+        "titleSlug": "longest-palindromic-substring",
+        "timestamp": 1796639333,
+        "statusDisplay": "Time Limit Exceeded",
+        "lang": "python"
+      },
+      {
+        "title": "Median of Two Sorted Arrays",
+        "titleSlug": "median-of-two-sorted-arrays",
+        "timestamp": 1796639161,
+        "statusDisplay": "Accepted",
+        "lang": "python"
+      }
+    ],
+    "recentActivityDays": [
+      {
+        "timestamp": 1789862400,
+        "count": 4
+      },
+      {
+        "timestamp": 1789948800,
+        "count": 1
+      },
+      {
+        "timestamp": 1790640000,
+        "count": 3
+      },
+      {
+        "timestamp": 1790726400,
+        "count": 10
+      },
+      {
+        "timestamp": 1790812800,
+        "count": 1
+      },
+      {
+        "timestamp": 1791331200,
+        "count": 1
+      },
+      {
+        "timestamp": 1791417600,
+        "count": 2
+      },
+      {
+        "timestamp": 1791504000,
+        "count": 1
+      },
+      {
+        "timestamp": 1791590400,
+        "count": 1
+      },
+      {
+        "timestamp": 1791676800,
+        "count": 2
+      },
+      {
+        "timestamp": 1791763200,
+        "count": 1
+      },
+      {
+        "timestamp": 1791849600,
+        "count": 1
+      },
+      {
+        "timestamp": 1791936000,
+        "count": 2
+      },
+      {
+        "timestamp": 1796601600,
+        "count": 18
+      }
+    ],
+    "source": "leetcode-official-graphql",
+    "lastSuccessfulSyncAt": "2026-12-07T16:29:02.672Z"
+  },
+  "linkedin": {
+    "status": "fallback",
+    "apiConnected": false,
+    "mode": "structured-json-fallback",
+    "stale": false,
+    "error": null,
+    "notice": "Official LinkedIn REST API credentials (LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN) are not configured. Displaying verified structured updates and post links.",
+    "lastUpdated": "2026-12-07T16:40:18.790Z",
+    "lastAttemptAt": "2026-12-07T16:40:18.790Z",
+    "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
+    "updates": [
+      {
+        "id": "li-skimitar-internship",
+        "category": "Internship Announcement",
+        "title": "Completed Offline Machine Learning Internship at Skimitar Hindusthan Pvt. Ltd.",
+        "summary": "Completed a 15-day hands-on offline Machine Learning internship building practical model workflows and applying ML engineering practices to real-world datasets.",
+        "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+        "embedUrl": "",
+        "date": "2026-06-30",
+        "tags": [
+          "Machine Learning",
+          "Internship",
+          "Python"
+        ]
+      },
+      {
+        "id": "li-nscet-nexora-runner-up",
+        "category": "Hackathon Achievement",
+        "title": "Runner-Up at NSCET Nexora 2026 — Team ML FREAKS (Project NUVI)",
+        "summary": "Built Project NUVI, an offline-first digital healthcare platform, during a 30-hour inter-college hackathon and secured Runner-Up honors.",
+        "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+        "embedUrl": "",
+        "date": "2026-04-15",
+        "tags": [
+          "Hackathon",
+          "HealthTech",
+          "AI Systems"
+        ]
+      },
+      {
+        "id": "li-nptel-hci-elite",
+        "category": "Certification",
+        "title": "NPTEL Elite Certification in Human Computer Interaction (96%)",
+        "summary": "Earned NPTEL Elite distinction from IIT with a consolidated score of 96%, strengthening human-centered AI interface design.",
+        "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+        "embedUrl": "",
+        "date": "2026-04-01",
+        "tags": [
+          "NPTEL",
+          "HCI",
+          "UI Engineering"
+        ]
+      },
+      {
+        "id": "li-saiket-ml-internship",
+        "category": "Internship Announcement",
+        "title": "Machine Learning Internship Completed at Saiket Systems",
+        "summary": "Worked on structured data preprocessing, feature preparation, and reproducible machine learning dataset pipelines.",
+        "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+        "embedUrl": "",
+        "date": "2026-03-20",
+        "tags": [
+          "Data Pipelines",
+          "Feature Engineering",
+          "ML"
+        ]
+      },
+      {
+        "id": "li-naukri-young-turks",
+        "category": "Career Milestone",
+        "title": "93.91 Percentile Certificate of Merit — Naukri Campus Young Turks 2026",
+        "summary": "Recognized with a national Certificate of Merit in Naukri Campus Young Turks 2026 in collaboration with HCLTech.",
+        "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+        "embedUrl": "",
+        "date": "2026-03-05",
+        "tags": [
+          "Merit",
+          "HCLTech",
+          "Aptitude"
+        ]
+      },
+      {
+        "id": "li-tailor-io-yolov8",
+        "category": "Technical Post",
+        "title": "Engineering TAILOR.IO — Real-Time YOLOv8 Textile Defect Inspection",
+        "summary": "Shared technical architecture for automated bounding-box fabric defect localization using YOLOv8, OpenCV, and Streamlit.",
+        "postUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/recent-activity/all/",
+        "embedUrl": "",
+        "date": "2026-02-18",
+        "tags": [
+          "YOLOv8",
+          "Computer Vision",
+          "OpenCV"
+        ]
+      }
+    ]
+  }
+}

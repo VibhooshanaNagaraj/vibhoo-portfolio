@@ -1,0 +1,68 @@
+name: Sync Portfolio Integrations
+
+on:
+  schedule:
+    # Refresh GitHub, LeetCode, and LinkedIn snapshots automatically every 6 hours
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Prevent overlapping scheduled/manual runs from racing on commits or database upserts
+concurrency:
+  group: portfolio-sync-pipeline
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install backend dependencies
+        run: npm --prefix backend ci || npm --prefix backend install
+
+      - name: Synchronize GitHub, LeetCode & LinkedIn snapshots
+        env:
+          GITHUB_USERNAME: VibhooshanaNagaraj
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LEETCODE_USERNAME: VibhooshanaNagaraj
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+        run: node scripts/sync-portfolio.mjs
+
+      - name: Commit updated portfolio snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/portfolio-sync.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(sync): update GitHub, LeetCode & LinkedIn snapshot"
+            git push
+          else
+            echo "No snapshot changes to commit."
+          fi
+
+      - name: Trigger production Vercel sync endpoint (if configured)
+        env:
+          PRODUCTION_CRON_URL: ${{ secrets.PRODUCTION_CRON_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$PRODUCTION_CRON_URL" ]; then
+            echo "PRODUCTION_CRON_URL secret not set; skipping remote Vercel cron ping."
+            exit 0
+          fi
+          if [ -n "$CRON_SECRET" ]; then
+            curl -fsSL -H "Authorization: Bearer $CRON_SECRET" "$PRODUCTION_CRON_URL"
+          else
+            curl -fsSL "$PRODUCTION_CRON_URL"
+          fi

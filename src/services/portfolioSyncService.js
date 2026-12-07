@@ -3,7 +3,23 @@ import { siteConfig } from '../data/siteConfig';
 const CACHE_KEY = 'vibhooshana_portfolio_sync_v4';
 export const CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutes
 const REQUEST_TIMEOUT_MS = 9500;
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '');
+const DEFAULT_DEPLOYED_BACKEND = 'https://vibhoo-portfolio-backend.vercel.app';
+
+function getApiBase() {
+  const configured = (import.meta.env.VITE_API_BASE_URL || '').trim();
+  if (configured) {
+    return configured.replace(/\/$/, '');
+  }
+  if (
+    typeof window !== 'undefined' &&
+    !/^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname)
+  ) {
+    return DEFAULT_DEPLOYED_BACKEND;
+  }
+  return '';
+}
+
+const API_BASE = getApiBase();
 
 let inFlightSync = null;
 

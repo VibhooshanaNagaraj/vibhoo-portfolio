@@ -1,6 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "npm install && npm --prefix backend install",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "public/data/*.json"
+    }
+  },
   "crons": [
     {
       "path": "/api/cron/sync",

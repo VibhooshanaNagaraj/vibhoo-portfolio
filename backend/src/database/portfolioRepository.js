@@ -234,23 +234,27 @@ export class PortfolioRepository {
 
   async getGitHubData() {
     if (this.supabase) {
-      const [{ data: repos, error: repoErr }, { data: syncRow, error: statusErr }] =
-        await Promise.all([
-          this.supabase
-            .from('github_repositories')
-            .select('*')
-            .order('repo_pushed_at', { ascending: false })
-            .limit(12),
-          this.supabase.from('sync_status').select('*').eq('provider', 'github').maybeSingle()
-        ]);
-      if (repoErr) throw new Error(repoErr.message);
-      if (statusErr) throw new Error(statusErr.message);
+      try {
+        const [{ data: repos, error: repoErr }, { data: syncRow, error: statusErr }] =
+          await Promise.all([
+            this.supabase
+              .from('github_repositories')
+              .select('*')
+              .order('repo_pushed_at', { ascending: false })
+              .limit(12),
+            this.supabase.from('sync_status').select('*').eq('provider', 'github').maybeSingle()
+          ]);
+        if (repoErr) throw new Error(repoErr.message);
+        if (statusErr) throw new Error(statusErr.message);
 
-      return {
-        sync: syncRow || null,
-        profile: syncRow?.metadata || null,
-        repositories: (repos || []).map(mapGitHubRowToClient)
-      };
+        return {
+          sync: syncRow || null,
+          profile: syncRow?.metadata || null,
+          repositories: (repos || []).map(mapGitHubRowToClient)
+        };
+      } catch {
+        // Fall through cleanly to cached local fallback snapshot if Supabase is unreachable
+      }
     }
 
     const db = await this.#readLocalDb();
@@ -329,21 +333,25 @@ export class PortfolioRepository {
 
   async getLeetCodeData() {
     if (this.supabase) {
-      const [{ data: statRow, error: statErr }, { data: syncRow, error: statusErr }] =
-        await Promise.all([
-          this.supabase
-            .from('leetcode_statistics')
-            .select('*')
-            .eq('username', env.leetcodeUsername)
-            .maybeSingle(),
-          this.supabase.from('sync_status').select('*').eq('provider', 'leetcode').maybeSingle()
-        ]);
-      if (statErr) throw new Error(statErr.message);
-      if (statusErr) throw new Error(statusErr.message);
-      return {
-        sync: syncRow || null,
-        statistics: statRow ? mapLeetCodeRowToClient(statRow) : null
-      };
+      try {
+        const [{ data: statRow, error: statErr }, { data: syncRow, error: statusErr }] =
+          await Promise.all([
+            this.supabase
+              .from('leetcode_statistics')
+              .select('*')
+              .eq('username', env.leetcodeUsername)
+              .maybeSingle(),
+            this.supabase.from('sync_status').select('*').eq('provider', 'leetcode').maybeSingle()
+          ]);
+        if (statErr) throw new Error(statErr.message);
+        if (statusErr) throw new Error(statusErr.message);
+        return {
+          sync: syncRow || null,
+          statistics: statRow ? mapLeetCodeRowToClient(statRow) : null
+        };
+      } catch {
+        // Fall through cleanly to cached local fallback snapshot if Supabase is unreachable
+      }
     }
 
     const db = await this.#readLocalDb();
@@ -408,20 +416,24 @@ export class PortfolioRepository {
 
   async getLinkedInData() {
     if (this.supabase) {
-      const [{ data: rows, error: listErr }, { data: syncRow, error: statusErr }] =
-        await Promise.all([
-          this.supabase
-            .from('linkedin_updates')
-            .select('*')
-            .order('published_at', { ascending: false }),
-          this.supabase.from('sync_status').select('*').eq('provider', 'linkedin').maybeSingle()
-        ]);
-      if (listErr) throw new Error(listErr.message);
-      if (statusErr) throw new Error(statusErr.message);
-      return {
-        sync: syncRow || null,
-        updates: (rows || []).map(mapLinkedInRowToClient)
-      };
+      try {
+        const [{ data: rows, error: listErr }, { data: syncRow, error: statusErr }] =
+          await Promise.all([
+            this.supabase
+              .from('linkedin_updates')
+              .select('*')
+              .order('published_at', { ascending: false }),
+            this.supabase.from('sync_status').select('*').eq('provider', 'linkedin').maybeSingle()
+          ]);
+        if (listErr) throw new Error(listErr.message);
+        if (statusErr) throw new Error(statusErr.message);
+        return {
+          sync: syncRow || null,
+          updates: (rows || []).map(mapLinkedInRowToClient)
+        };
+      } catch {
+        // Fall through cleanly to cached local fallback snapshot if Supabase is unreachable
+      }
     }
 
     const db = await this.#readLocalDb();
@@ -442,30 +454,33 @@ export class PortfolioRepository {
     const nowIso = new Date().toISOString();
 
     if (this.supabase) {
-      const { data: existing } = await this.supabase
-        .from('sync_status')
-        .select('*')
-        .eq('provider', provider)
-        .maybeSingle();
+      try {
+        const { data: existing } = await this.supabase
+          .from('sync_status')
+          .select('*')
+          .eq('provider', provider)
+          .maybeSingle();
 
-      const hasPriorSuccess = Boolean(existing?.last_successful_sync_at);
-      const { error } = await this.supabase.from('sync_status').upsert(
-        {
-          provider,
-          status: hasPriorSuccess ? 'cached-fallback' : 'error',
-          stale: hasPriorSuccess,
-          source: existing?.source || null,
-          api_connected: Boolean(existing?.api_connected),
-          metadata: existing?.metadata || {},
-          error_message: errorMessage,
-          last_successful_sync_at: existing?.last_successful_sync_at || null,
-          last_attempt_at: nowIso,
-          updated_at: nowIso
-        },
-        { onConflict: 'provider' }
-      );
-      if (error) throw new Error(error.message);
-      return;
+        const hasPriorSuccess = Boolean(existing?.last_successful_sync_at);
+        const { error } = await this.supabase.from('sync_status').upsert(
+          {
+            provider,
+            status: hasPriorSuccess ? 'cached-fallback' : 'error',
+            stale: hasPriorSuccess,
+            source: existing?.source || null,
+            api_connected: Boolean(existing?.api_connected),
+            metadata: existing?.metadata || {},
+            error_message: errorMessage,
+            last_successful_sync_at: existing?.last_successful_sync_at || null,
+            last_attempt_at: nowIso,
+            updated_at: nowIso
+          },
+          { onConflict: 'provider' }
+        );
+        if (!error) return;
+      } catch {
+        // Fall through cleanly to local fallback record if Supabase itself is unreachable
+      }
     }
 
     const db = await this.#readLocalDb();
@@ -488,11 +503,18 @@ export class PortfolioRepository {
 
   async getSyncStatus() {
     let rows = {};
+    let modeInfo = this.getMode();
     if (this.supabase) {
-      const { data, error } = await this.supabase.from('sync_status').select('*');
-      if (error) throw new Error(error.message);
-      for (const r of data || []) {
-        rows[r.provider] = r;
+      try {
+        const { data, error } = await this.supabase.from('sync_status').select('*');
+        if (error) throw new Error(error.message);
+        for (const r of data || []) {
+          rows[r.provider] = r;
+        }
+      } catch {
+        const db = await this.#readLocalDb();
+        rows = db.sync_status || {};
+        modeInfo = { provider: 'supabase', configured: true, mode: 'local-file-fallback' };
       }
     } else {
       const db = await this.#readLocalDb();
@@ -509,7 +531,7 @@ export class PortfolioRepository {
       timestamps.length > 0 ? new Date(Math.max(...timestamps)).toISOString() : null;
 
     return {
-      database: this.getMode(),
+      database: modeInfo,
       lastSuccessfulSyncAt,
       providers: {
         github: rows.github || null,

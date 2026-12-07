@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "lastSyncedAt": "2026-12-07T16:29:03.128Z",
-  "lastAttemptAt": "2026-12-07T16:40:19.588Z",
+  "lastAttemptAt": "2026-12-07T17:27:00.392Z",
   "syncIntervalMinutes": 360,
   "github": {
     "status": "ok",
@@ -270,14 +270,14 @@
     "lastSuccessfulSyncAt": "2026-12-07T16:29:02.672Z"
   },
   "linkedin": {
-    "status": "fallback",
+    "status": "cached-fallback",
     "apiConnected": false,
     "mode": "structured-json-fallback",
-    "stale": false,
-    "error": null,
+    "stale": true,
+    "error": "Supabase LinkedIn upsert failed: TypeError: fetch failed",
     "notice": "Official LinkedIn REST API credentials (LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN) are not configured. Displaying verified structured updates and post links.",
-    "lastUpdated": "2026-12-07T16:40:18.790Z",
-    "lastAttemptAt": "2026-12-07T16:40:18.790Z",
+    "lastUpdated": "2026-12-07T17:00:00.517Z",
+    "lastAttemptAt": "2026-12-07T17:26:32.183Z",
     "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
     "updates": [
       {

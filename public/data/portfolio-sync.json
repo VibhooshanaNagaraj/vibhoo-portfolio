@@ -1,25 +1,40 @@
 {
   "schemaVersion": 2,
-  "lastSyncedAt": "2026-12-07T16:29:03.128Z",
-  "lastAttemptAt": "2026-12-07T17:27:00.392Z",
+  "lastSyncedAt": "2026-12-08T05:52:29.764Z",
+  "lastAttemptAt": "2026-12-08T05:52:29.764Z",
   "syncIntervalMinutes": 360,
   "github": {
     "status": "ok",
     "stale": false,
     "error": null,
-    "source": "github-rest-public",
-    "lastUpdated": "2026-12-07T16:29:02.620Z",
-    "lastAttemptAt": "2026-12-07T16:29:02.620Z",
+    "source": "github-rest-authenticated",
+    "lastUpdated": "2026-12-08T05:52:29.399Z",
+    "lastAttemptAt": "2026-12-08T05:52:29.399Z",
     "profile": {
       "username": "VibhooshanaNagaraj",
       "profileUrl": "https://github.com/VibhooshanaNagaraj",
-      "publicRepos": 9,
+      "publicRepos": 10,
       "followers": 0,
       "following": 0,
       "totalStars": 0,
       "totalForks": 0
     },
     "repos": [
+      {
+        "id": 1487369133,
+        "name": "vibhoo-portfolio",
+        "fullName": "VibhooshanaNagaraj/vibhoo-portfolio",
+        "description": "Personal developer portfolio with automated GitHub, LeetCode and LinkedIn integrations.",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/vibhoo-portfolio",
+        "homepage": "https://vibhoo-portfolio-backend.vercel.app",
+        "topics": [],
+        "createdAt": "2026-12-07T17:16:47Z",
+        "updatedAt": "2026-12-07T17:59:06Z",
+        "pushedAt": "2026-12-07T18:10:21Z"
+      },
       {
         "id": 1356108427,
         "name": "dhana-book-store-billing",
@@ -146,25 +161,32 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "lastUpdated": "2026-12-07T16:29:02.672Z",
-    "lastAttemptAt": "2026-12-07T16:29:02.672Z",
+    "lastUpdated": "2026-12-08T05:52:29.453Z",
+    "lastAttemptAt": "2026-12-08T05:52:29.453Z",
     "username": "VibhooshanaNagaraj",
     "profileUrl": "https://leetcode.com/u/VibhooshanaNagaraj/",
-    "totalSolved": 54,
+    "totalSolved": 55,
     "totalQuestions": 4137,
     "easySolved": 38,
     "totalEasy": 979,
-    "mediumSolved": 12,
+    "mediumSolved": 13,
     "totalMedium": 2160,
     "hardSolved": 4,
     "totalHard": 998,
     "ranking": 2768797,
-    "totalSubmissions": 65,
-    "acceptedSubmissions": 59,
-    "acceptanceRate": 90.8,
+    "totalSubmissions": 66,
+    "acceptedSubmissions": 60,
+    "acceptanceRate": 90.9,
     "streak": 8,
     "totalActiveDays": 19,
     "recentSubmissions": [
+      {
+        "title": "String to Integer (atoi)",
+        "titleSlug": "string-to-integer-atoi",
+        "timestamp": 1796670731,
+        "statusDisplay": "Accepted",
+        "lang": "python"
+      },
       {
         "title": "Reverse Integer",
         "titleSlug": "reverse-integer",
@@ -198,13 +220,6 @@
         "titleSlug": "longest-palindromic-substring",
         "timestamp": 1796639333,
         "statusDisplay": "Time Limit Exceeded",
-        "lang": "python"
-      },
-      {
-        "title": "Median of Two Sorted Arrays",
-        "titleSlug": "median-of-two-sorted-arrays",
-        "timestamp": 1796639161,
-        "statusDisplay": "Accepted",
         "lang": "python"
       }
     ],
@@ -263,21 +278,21 @@
       },
       {
         "timestamp": 1796601600,
-        "count": 18
+        "count": 19
       }
     ],
     "source": "leetcode-official-graphql",
-    "lastSuccessfulSyncAt": "2026-12-07T16:29:02.672Z"
+    "lastSuccessfulSyncAt": "2026-12-08T05:52:29.453Z"
   },
   "linkedin": {
-    "status": "cached-fallback",
+    "status": "fallback",
     "apiConnected": false,
     "mode": "structured-json-fallback",
-    "stale": true,
-    "error": "Supabase LinkedIn upsert failed: TypeError: fetch failed",
+    "stale": false,
+    "error": null,
     "notice": "Official LinkedIn REST API credentials (LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN) are not configured. Displaying verified structured updates and post links.",
-    "lastUpdated": "2026-12-07T17:00:00.517Z",
-    "lastAttemptAt": "2026-12-07T17:26:32.183Z",
+    "lastUpdated": "2026-12-08T05:52:29.456Z",
+    "lastAttemptAt": "2026-12-08T05:52:29.456Z",
     "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
     "updates": [
       {

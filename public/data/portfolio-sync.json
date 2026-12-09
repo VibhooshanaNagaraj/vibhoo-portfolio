@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "lastSyncedAt": "2026-12-09T02:59:49.654Z",
-  "lastAttemptAt": "2026-12-09T02:59:49.654Z",
+  "lastSyncedAt": "2026-12-09T19:36:35.303Z",
+  "lastAttemptAt": "2026-12-09T19:36:35.303Z",
   "syncIntervalMinutes": 360,
   "github": {
     "status": "ok",
     "stale": false,
     "error": null,
     "source": "github-rest-authenticated",
-    "lastUpdated": "2026-12-09T02:59:49.098Z",
-    "lastAttemptAt": "2026-12-09T02:59:49.098Z",
+    "lastUpdated": "2026-12-09T19:36:34.660Z",
+    "lastAttemptAt": "2026-12-09T19:36:34.660Z",
     "profile": {
       "username": "VibhooshanaNagaraj",
       "profileUrl": "https://github.com/VibhooshanaNagaraj",
@@ -33,7 +33,7 @@
         "topics": [],
         "createdAt": "2026-12-07T17:16:47Z",
         "updatedAt": "2026-12-07T17:59:06Z",
-        "pushedAt": "2026-12-08T17:23:38Z"
+        "pushedAt": "2026-12-09T02:59:50Z"
       },
       {
         "id": 1356108427,
@@ -161,73 +161,69 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "lastUpdated": "2026-12-09T02:59:49.153Z",
-    "lastAttemptAt": "2026-12-09T02:59:49.153Z",
+    "lastUpdated": "2026-12-09T19:36:34.692Z",
+    "lastAttemptAt": "2026-12-09T19:36:34.692Z",
     "username": "VibhooshanaNagaraj",
     "profileUrl": "https://leetcode.com/u/VibhooshanaNagaraj/",
-    "totalSolved": 75,
+    "totalSolved": 100,
     "totalQuestions": 4138,
     "easySolved": 43,
     "totalEasy": 979,
-    "mediumSolved": 24,
+    "mediumSolved": 40,
     "totalMedium": 2160,
-    "hardSolved": 8,
+    "hardSolved": 17,
     "totalHard": 999,
-    "ranking": 2163262,
-    "totalSubmissions": 86,
-    "acceptedSubmissions": 80,
-    "acceptanceRate": 93,
+    "ranking": 1747407,
+    "totalSubmissions": 117,
+    "acceptedSubmissions": 105,
+    "acceptanceRate": 89.7,
     "streak": 8,
-    "totalActiveDays": 20,
+    "totalActiveDays": 21,
     "recentSubmissions": [
       {
-        "title": "Length of the Longest Increasing Path",
-        "titleSlug": "length-of-the-longest-increasing-path",
-        "timestamp": 1796725740,
+        "title": "Maximum Subarray",
+        "titleSlug": "maximum-subarray",
+        "timestamp": 1796811683,
         "statusDisplay": "Accepted",
         "lang": "python"
       },
       {
-        "title": "Excel Sheet Column Title",
-        "titleSlug": "excel-sheet-column-title",
-        "timestamp": 1796724778,
+        "title": "N-Queens II",
+        "titleSlug": "n-queens-ii",
+        "timestamp": 1796811607,
         "statusDisplay": "Accepted",
         "lang": "python"
       },
       {
-        "title": "Intersection of Two Linked Lists",
-        "titleSlug": "intersection-of-two-linked-lists",
-        "timestamp": 1796724670,
+        "title": "N-Queens",
+        "titleSlug": "n-queens",
+        "timestamp": 1796811449,
         "statusDisplay": "Accepted",
         "lang": "python"
       },
       {
-        "title": "Binary Tree Postorder Traversal",
-        "titleSlug": "binary-tree-postorder-traversal",
-        "timestamp": 1796724572,
+        "title": "Pow(x, n)",
+        "titleSlug": "powx-n",
+        "timestamp": 1796811336,
         "statusDisplay": "Accepted",
         "lang": "python"
       },
       {
-        "title": "Binary Tree Preorder Traversal",
-        "titleSlug": "binary-tree-preorder-traversal",
-        "timestamp": 1796724496,
-        "statusDisplay": "Accepted",
+        "title": "Pow(x, n)",
+        "titleSlug": "powx-n",
+        "timestamp": 1796811285,
+        "statusDisplay": "Wrong Answer",
         "lang": "python"
       },
       {
-        "title": "Reverse Nodes in k-Group",
-        "titleSlug": "reverse-nodes-in-k-group",
-        "timestamp": 1796724261,
-        "statusDisplay": "Accepted",
+        "title": "Pow(x, n)",
+        "titleSlug": "powx-n",
+        "timestamp": 1796811165,
+        "statusDisplay": "Wrong Answer",
         "lang": "python"
       }
     ],
     "recentActivityDays": [
-      {
-        "timestamp": 1789948800,
-        "count": 1
-      },
       {
         "timestamp": 1790640000,
         "count": 3
@@ -279,10 +275,14 @@
       {
         "timestamp": 1796688000,
         "count": 20
+      },
+      {
+        "timestamp": 1796774400,
+        "count": 31
       }
     ],
     "source": "leetcode-official-graphql",
-    "lastSuccessfulSyncAt": "2026-12-09T02:59:49.153Z"
+    "lastSuccessfulSyncAt": "2026-12-09T19:36:34.692Z"
   },
   "linkedin": {
     "status": "fallback",
@@ -291,8 +291,8 @@
     "stale": false,
     "error": null,
     "notice": "Official LinkedIn REST API credentials (LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN) are not configured. Displaying verified structured updates and post links.",
-    "lastUpdated": "2026-12-09T02:59:49.155Z",
-    "lastAttemptAt": "2026-12-09T02:59:49.155Z",
+    "lastUpdated": "2026-12-09T19:36:34.693Z",
+    "lastAttemptAt": "2026-12-09T19:36:34.693Z",
     "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
     "updates": [
       {

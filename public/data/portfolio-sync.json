@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "lastSyncedAt": "2026-12-11T22:37:05.520Z",
-  "lastAttemptAt": "2026-12-11T22:37:05.520Z",
+  "lastSyncedAt": "2026-12-12T12:50:41.635Z",
+  "lastAttemptAt": "2026-12-12T12:50:41.635Z",
   "syncIntervalMinutes": 360,
   "github": {
     "status": "ok",
     "stale": false,
     "error": null,
     "source": "github-rest-authenticated",
-    "lastUpdated": "2026-12-11T22:37:04.937Z",
-    "lastAttemptAt": "2026-12-11T22:37:04.937Z",
+    "lastUpdated": "2026-12-12T12:50:41.100Z",
+    "lastAttemptAt": "2026-12-12T12:50:41.100Z",
     "profile": {
       "username": "VibhooshanaNagaraj",
       "profileUrl": "https://github.com/VibhooshanaNagaraj",
@@ -33,7 +33,7 @@
         "topics": [],
         "createdAt": "2026-12-07T17:16:47Z",
         "updatedAt": "2026-12-07T17:59:06Z",
-        "pushedAt": "2026-12-11T04:58:21Z"
+        "pushedAt": "2026-12-11T22:37:06Z"
       },
       {
         "id": 1356108427,
@@ -161,8 +161,8 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "lastUpdated": "2026-12-11T22:37:04.987Z",
-    "lastAttemptAt": "2026-12-11T22:37:04.987Z",
+    "lastUpdated": "2026-12-12T12:50:41.155Z",
+    "lastAttemptAt": "2026-12-12T12:50:41.155Z",
     "username": "VibhooshanaNagaraj",
     "profileUrl": "https://leetcode.com/u/VibhooshanaNagaraj/",
     "totalSolved": 107,
@@ -173,7 +173,7 @@
     "totalMedium": 2160,
     "hardSolved": 18,
     "totalHard": 999,
-    "ranking": 1646253,
+    "ranking": 1646924,
     "totalSubmissions": 125,
     "acceptedSubmissions": 113,
     "acceptanceRate": 90.4,
@@ -282,7 +282,7 @@
       }
     ],
     "source": "leetcode-official-graphql",
-    "lastSuccessfulSyncAt": "2026-12-11T22:37:04.987Z"
+    "lastSuccessfulSyncAt": "2026-12-12T12:50:41.155Z"
   },
   "linkedin": {
     "status": "fallback",
@@ -291,8 +291,8 @@
     "stale": false,
     "error": null,
     "notice": "Official LinkedIn REST API credentials (LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN) are not configured. Displaying verified structured updates and post links.",
-    "lastUpdated": "2026-12-11T22:37:04.990Z",
-    "lastAttemptAt": "2026-12-11T22:37:04.990Z",
+    "lastUpdated": "2026-12-12T12:50:41.157Z",
+    "lastAttemptAt": "2026-12-12T12:50:41.157Z",
     "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
     "updates": [
       {

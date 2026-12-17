@@ -1,25 +1,40 @@
 {
   "schemaVersion": 2,
-  "lastSyncedAt": "2026-12-17T12:01:36.647Z",
-  "lastAttemptAt": "2026-12-17T12:01:36.647Z",
+  "lastSyncedAt": "2026-12-17T21:37:32.074Z",
+  "lastAttemptAt": "2026-12-17T21:37:32.074Z",
   "syncIntervalMinutes": 360,
   "github": {
     "status": "ok",
     "stale": false,
     "error": null,
     "source": "github-rest-authenticated",
-    "lastUpdated": "2026-12-17T12:01:36.220Z",
-    "lastAttemptAt": "2026-12-17T12:01:36.220Z",
+    "lastUpdated": "2026-12-17T21:37:31.668Z",
+    "lastAttemptAt": "2026-12-17T21:37:31.668Z",
     "profile": {
       "username": "VibhooshanaNagaraj",
       "profileUrl": "https://github.com/VibhooshanaNagaraj",
-      "publicRepos": 10,
+      "publicRepos": 11,
       "followers": 0,
       "following": 0,
       "totalStars": 0,
       "totalForks": 0
     },
     "repos": [
+      {
+        "id": 1500901587,
+        "name": "KNOX-AI-Assistant",
+        "fullName": "VibhooshanaNagaraj/KNOX-AI-Assistant",
+        "description": "An intelligent personal AI assistant powered by LLMs, RAG, and secure API integration",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "htmlUrl": "https://github.com/VibhooshanaNagaraj/KNOX-AI-Assistant",
+        "homepage": "",
+        "topics": [],
+        "createdAt": "2026-12-17T16:07:03Z",
+        "updatedAt": "2026-12-17T16:26:51Z",
+        "pushedAt": "2026-12-17T16:26:47Z"
+      },
       {
         "id": 1487369133,
         "name": "vibhoo-portfolio",
@@ -33,7 +48,7 @@
         "topics": [],
         "createdAt": "2026-12-07T17:16:47Z",
         "updatedAt": "2026-12-07T17:59:06Z",
-        "pushedAt": "2026-12-17T03:48:42Z"
+        "pushedAt": "2026-12-17T12:01:37Z"
       },
       {
         "id": 1356108427,
@@ -161,8 +176,8 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "lastUpdated": "2026-12-17T12:01:36.257Z",
-    "lastAttemptAt": "2026-12-17T12:01:36.257Z",
+    "lastUpdated": "2026-12-17T21:37:31.722Z",
+    "lastAttemptAt": "2026-12-17T21:37:31.722Z",
     "username": "VibhooshanaNagaraj",
     "profileUrl": "https://leetcode.com/u/VibhooshanaNagaraj/",
     "totalSolved": 107,
@@ -282,7 +297,7 @@
       }
     ],
     "source": "leetcode-official-graphql",
-    "lastSuccessfulSyncAt": "2026-12-17T12:01:36.257Z"
+    "lastSuccessfulSyncAt": "2026-12-17T21:37:31.722Z"
   },
   "linkedin": {
     "status": "fallback",
@@ -291,8 +306,8 @@
     "stale": false,
     "error": null,
     "notice": "Official LinkedIn REST API credentials (LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN) are not configured. Displaying verified structured updates and post links.",
-    "lastUpdated": "2026-12-17T12:01:36.258Z",
-    "lastAttemptAt": "2026-12-17T12:01:36.258Z",
+    "lastUpdated": "2026-12-17T21:37:31.724Z",
+    "lastAttemptAt": "2026-12-17T21:37:31.724Z",
     "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
     "updates": [
       {

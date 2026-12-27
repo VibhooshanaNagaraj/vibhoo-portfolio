@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "lastSyncedAt": "2026-12-27T03:15:44.105Z",
-  "lastAttemptAt": "2026-12-27T03:15:44.105Z",
+  "lastSyncedAt": "2026-12-27T12:18:15.790Z",
+  "lastAttemptAt": "2026-12-27T12:18:15.790Z",
   "syncIntervalMinutes": 360,
   "github": {
     "status": "ok",
     "stale": false,
     "error": null,
     "source": "github-rest-authenticated",
-    "lastUpdated": "2026-12-27T03:15:43.795Z",
-    "lastAttemptAt": "2026-12-27T03:15:43.795Z",
+    "lastUpdated": "2026-12-27T12:18:15.456Z",
+    "lastAttemptAt": "2026-12-27T12:18:15.456Z",
     "profile": {
       "username": "VibhooshanaNagaraj",
       "profileUrl": "https://github.com/VibhooshanaNagaraj",
@@ -33,7 +33,7 @@
         "topics": [],
         "createdAt": "2026-12-07T17:16:47Z",
         "updatedAt": "2026-12-07T17:59:06Z",
-        "pushedAt": "2026-12-26T21:11:35Z"
+        "pushedAt": "2026-12-27T03:15:44Z"
       },
       {
         "id": 1500901587,
@@ -176,19 +176,19 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "lastUpdated": "2026-12-27T03:15:43.837Z",
-    "lastAttemptAt": "2026-12-27T03:15:43.837Z",
+    "lastUpdated": "2026-12-27T12:18:15.509Z",
+    "lastAttemptAt": "2026-12-27T12:18:15.509Z",
     "username": "VibhooshanaNagaraj",
     "profileUrl": "https://leetcode.com/u/VibhooshanaNagaraj/",
     "totalSolved": 107,
-    "totalQuestions": 4152,
+    "totalQuestions": 4156,
     "easySolved": 43,
-    "totalEasy": 982,
+    "totalEasy": 983,
     "mediumSolved": 46,
-    "totalMedium": 2166,
+    "totalMedium": 2168,
     "hardSolved": 18,
-    "totalHard": 1004,
-    "ranking": 1656389,
+    "totalHard": 1005,
+    "ranking": 1657060,
     "totalSubmissions": 125,
     "acceptedSubmissions": 113,
     "acceptanceRate": 90.4,
@@ -297,7 +297,7 @@
       }
     ],
     "source": "leetcode-official-graphql",
-    "lastSuccessfulSyncAt": "2026-12-27T03:15:43.837Z"
+    "lastSuccessfulSyncAt": "2026-12-27T12:18:15.509Z"
   },
   "linkedin": {
     "status": "fallback",
@@ -306,8 +306,8 @@
     "stale": false,
     "error": null,
     "notice": "Official LinkedIn REST API credentials (LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN) are not configured. Displaying verified structured updates and post links.",
-    "lastUpdated": "2026-12-27T03:15:43.839Z",
-    "lastAttemptAt": "2026-12-27T03:15:43.839Z",
+    "lastUpdated": "2026-12-27T12:18:15.511Z",
+    "lastAttemptAt": "2026-12-27T12:18:15.511Z",
     "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
     "updates": [
       {

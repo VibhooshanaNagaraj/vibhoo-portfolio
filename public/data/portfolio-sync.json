@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "lastSyncedAt": "2026-12-28T15:00:36.656Z",
-  "lastAttemptAt": "2026-12-28T15:00:36.656Z",
+  "lastSyncedAt": "2026-12-29T01:20:57.212Z",
+  "lastAttemptAt": "2026-12-29T01:20:57.212Z",
   "syncIntervalMinutes": 360,
   "github": {
     "status": "ok",
     "stale": false,
     "error": null,
     "source": "github-rest-authenticated",
-    "lastUpdated": "2026-12-28T15:00:36.206Z",
-    "lastAttemptAt": "2026-12-28T15:00:36.206Z",
+    "lastUpdated": "2026-12-29T01:20:56.896Z",
+    "lastAttemptAt": "2026-12-29T01:20:56.896Z",
     "profile": {
       "username": "VibhooshanaNagaraj",
       "profileUrl": "https://github.com/VibhooshanaNagaraj",
@@ -33,7 +33,7 @@
         "topics": [],
         "createdAt": "2026-12-07T17:16:47Z",
         "updatedAt": "2026-12-07T17:59:06Z",
-        "pushedAt": "2026-12-28T03:47:03Z"
+        "pushedAt": "2026-12-28T15:00:37Z"
       },
       {
         "id": 1500901587,
@@ -176,8 +176,8 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "lastUpdated": "2026-12-28T15:00:36.240Z",
-    "lastAttemptAt": "2026-12-28T15:00:36.240Z",
+    "lastUpdated": "2026-12-29T01:20:56.935Z",
+    "lastAttemptAt": "2026-12-29T01:20:56.935Z",
     "username": "VibhooshanaNagaraj",
     "profileUrl": "https://leetcode.com/u/VibhooshanaNagaraj/",
     "totalSolved": 107,
@@ -297,7 +297,7 @@
       }
     ],
     "source": "leetcode-official-graphql",
-    "lastSuccessfulSyncAt": "2026-12-28T15:00:36.240Z"
+    "lastSuccessfulSyncAt": "2026-12-29T01:20:56.935Z"
   },
   "linkedin": {
     "status": "fallback",
@@ -306,8 +306,8 @@
     "stale": false,
     "error": null,
     "notice": "Official LinkedIn REST API credentials (LINKEDIN_ACCESS_TOKEN & LINKEDIN_PERSON_URN) are not configured. Displaying verified structured updates and post links.",
-    "lastUpdated": "2026-12-28T15:00:36.241Z",
-    "lastAttemptAt": "2026-12-28T15:00:36.241Z",
+    "lastUpdated": "2026-12-29T01:20:56.936Z",
+    "lastAttemptAt": "2026-12-29T01:20:56.936Z",
     "profileUrl": "https://www.linkedin.com/in/vibhooshana-nagaraj-068202377/",
     "updates": [
       {
